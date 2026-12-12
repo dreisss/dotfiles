@@ -26,7 +26,7 @@
   };
 
   "org/gnome/shell".favorite-apps = [
-    "anytype.desktop"
+    "thymer.desktop"
     "google-chrome.desktop"
     "com.mitchellh.ghostty.desktop"
     "org.gnome.Nautilus.desktop"

@@ -4,6 +4,8 @@
   environment.systemPackages = with pkgs; lib.flatten [
     # utilities
     custom.anytype
+    custom.thymer
+    custom.thymercli
     # (with unstable; [
     #   anytype
     # ])
@@ -29,7 +31,7 @@
     fish
     starship
     helix
-    vscode
+    # vscode
     git
     git-lfs
     license-generator
@@ -101,14 +103,14 @@
         xlsx2csv
         matplotlib
 
-        manim
+        # manim
         # scienceplots
-        ipython
+        # ipython
       ]))
 
       # other
       ffmpeg
-      manim
+      # manim
       # cbqn
 
       # data related
@@ -116,13 +118,12 @@
 
       # game dev
       aseprite
+      godot
 
       # ai
-      gemini-cli
       antigravity-ide
       antigravity-cli
       codex
-      claude-code
     ])
 
     # latex
